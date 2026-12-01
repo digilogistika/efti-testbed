@@ -1,0 +1,42 @@
+Copyright (c) 2026 Digilogistika Keskus OÜ (registry code 14979341), Tallinn, Estonia.
+All rights reserved.
+
+1. What this notice covers
+
+   This notice covers the documentation and all other original content of this
+   repository and of the website published from it (the "Content"), unless a
+   file or section states otherwise.
+
+2. What you may do
+
+   You may read the Content and use it to connect your own eFTI gate, eFTI
+   platform or competent authority system to the eFTI TestBed, and to test that
+   connection.
+
+3. What you may not do without prior written permission
+
+   You may not copy, modify, publish, distribute, sublicense or sell the
+   Content, in whole or in part, or use it to offer a testing or gate service
+   of your own, without the prior written permission of Digilogistika
+   Keskus OÜ.
+
+4. What this notice does not cover
+
+   - The XML schemas in the folder "xsd" are the eFTI message schemas published
+     by the European Commission (DG MOVE). They are unchanged copies provided
+     for convenience. Digilogistika Keskus OÜ claims no rights in them; the
+     terms of their publisher apply.
+   - Names and logos of projects, organisations and companies belong to their
+     respective owners and are used for identification only.
+   - The eFTI TestBed software itself is not part of this repository. Access to
+     the eFTI TestBed service is subject to a separate agreement with
+     Digilogistika Keskus OÜ.
+
+5. No warranty
+
+   The Content is provided "as is", without warranty of any kind. Digilogistika
+   Keskus OÜ is not liable for any damage arising from its use.
+
+6. Contact
+
+   Requests for permission: support@dlk.ee
