@@ -70,7 +70,7 @@
 
 <div class="efti-onboarding-banner">
   Want to integrate with the eFTI TestBed?
-  <a href="https://forms.office.com/r/sGm0CrgHtT">Fill out the access request form</a>
+  <a href="https://forms.cloud.microsoft/pages/responsepage.aspx?id=216EV8v_1kyz2FCUBP-CnB5cJKWx6uFEvDvWCqyjINVURE5DMU9CT1JESkIyNDYyWFBPUUUwV0dMSS4u&route=shorturl">Fill out the access request form</a>
 </div>
 
 ## Introduction
@@ -103,7 +103,7 @@ The **eu-ee31** public IP: 46.62.227.86
 
 <div class="efti-onboarding-card">
   <p>If you want to integrate with the eFTI TestBed, please fill out the access request form.</p>
-  <a class="efti-onboarding-cta" href="https://forms.office.com/r/sGm0CrgHtT">eFTI TestBed Access Request Information Form</a>
+  <a class="efti-onboarding-cta" href="https://forms.cloud.microsoft/pages/responsepage.aspx?id=216EV8v_1kyz2FCUBP-CnB5cJKWx6uFEvDvWCqyjINVURE5DMU9CT1JESkIyNDYyWFBPUUUwV0dMSS4u&route=shorturl">eFTI TestBed Access Request Information Form</a>
   <p style="margin-top: 1rem; margin-bottom: 0;">After submitting your request, you will receive credentials for a user account with access to the <strong>Admin Panel</strong>. For any additional questions, you can contact <a href="mailto:support@dlk.ee">support@dlk.ee</a>.</p>
 </div>
 
